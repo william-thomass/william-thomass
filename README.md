@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.imgur.com/L0O051z.gif" />
+  <img src="https://i.imgur.com/H6F7Mn9.gif" />
 </p>
 
 ### **Estudante de Programação!**
