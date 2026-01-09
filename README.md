@@ -1,4 +1,6 @@
-# Olá, eu sou William Thomas 👋
+# <p align="start">
+  <img src="https://i.imgur.com/L0O051z.gif" />
+</p>
 
 ### **Estudante de Programação!**
 
