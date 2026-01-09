@@ -1,4 +1,4 @@
-# <p align="start">
+<p align="center">
   <img src="https://i.imgur.com/L0O051z.gif" />
 </p>
 
